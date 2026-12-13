@@ -7631,7 +7631,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-msem-namecheck.mse-export-template
-		version:			2026-08-28
+		version:			2026-12-13
 		installer group:	magic/Exporters/MSEM Name Check
 		position hint:		960301
 		short name:			MSEM Name Check
@@ -7734,7 +7734,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-namecheck-revolution.mse-export-template
-		version:			2026-08-28
+		version:			2026-12-11
 		installer group:	magic/Exporters/Revolution Name Check
 		position hint:		960301
 		short name:			Revolution Name Check
@@ -7748,7 +7748,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-namecheck.mse-export-template
-		version:			2026-08-28
+		version:			2026-12-11
 		installer group:	magic/Exporters/MTG Name Check
 		position hint:		960300
 		short name:			Name Check
