@@ -332,7 +332,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-blends.mse-include
-		version:			2026-08-28
+		version:			2026-12-27
 		installer group:	magic/Game Files/Blending
 		position hint:		02
 		short name:			Blending
@@ -340,7 +340,7 @@ installer:
 		icon url:			https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-blends.mse-include.icon.png
 		depends on:
 			package:			magic.mse-game
-			version:			2026-08-28
+			version:			2026-12-27
 installer:
 	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-booster-mini.mse-style.mse-installer
 	downloadable:		true
@@ -4099,7 +4099,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-m15-saga.mse-style
-		version:			2026-10-06
+		version:			2026-12-26
 		installer group:	magic/M15 Frames/Standard/M15 Saga
 		position hint:		000010
 		short name:			M15 Saga
@@ -5537,6 +5537,61 @@ installer:
 		depends on:
 			package:		magic-mainframe-extras.mse-include
 			version:		2007-09-23
+installer:
+	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-star-trek-enterprise.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-star-trek-enterprise.mse-style
+		version:			2026-09-06
+		installer group:	magic/M15 Frames/Booster Fun/Classic Enterprise
+		position hint:		013501
+		short name:			Classic Enterprise
+		full name:			Star Trek Showcase
+		icon url:			https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-star-trek-enterprise.mse-style.icon.png
+		depends on:
+			package:		magic.mse-game
+			version:		2026-09-06
+		depends on:
+			package:		magic-mana-large.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-mana-small.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-modules.mse-include
+			version:		2026-08-28
+		depends on:
+			package:		magic-mainframe-extras.mse-include
+			version:		2007-09-23
+installer:
+	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-star-trek-klingon.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-star-trek-klingon.mse-style
+		version:			2026-11-21
+		installer group:	magic/M15 Frames/Booster Fun/Klingon
+		position hint:		013502
+		short name:			Klingon
+		full name:			Star Trek Showcase
+		icon url:			https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-star-trek-klingon.mse-style.icon.png
+		depends on:
+			package:		magic.mse-game
+			version:		2026-09-06
+		depends on:
+			package:		magic-mana-large.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-mana-small.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-modules.mse-include
+			version:		2026-08-28
+		depends on:
+			package:		magic-mainframe-extras.mse-include
+			version:		2007-09-23
+		depends on:
+			package:		magic-mana-star-trek-klingon.mse-symbol-font
+			version:		2026-11-21
 installer:
 	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-star-trek-lcars.mse-style.mse-installer
 	downloadable:		true
@@ -7552,6 +7607,19 @@ installer:
 		depends on:
 			package: magic-modules.mse-include
 			version: 2024-10-01
+installer:
+	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-mana-star-trek-klingon.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-star-trek-klingon.mse-symbol-font
+		version:			2026-11-21
+		installer group:	magic/Mana Symbols/Star Trek Klingon Showcase
+		position hint:		850206
+		short name:			Star Trek Klingon Showcase
+		icon url:			https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-mana-star-trek-klingon.mse-symbol-font.icon.png
+		depends on:
+			package:		magic-modules.mse-include
+			version:		2026-08-28
 installer:
 	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-mana-star-trek-lcars.mse-symbol-font.mse-installer
 	downloadable:		true
@@ -11165,7 +11233,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic.mse-game
-		version:			2026-11-22
+		version:			2026-12-27
 		installer group:	magic/Game Files
 		position hint:		00
 		short name:			Magic
@@ -11176,7 +11244,7 @@ installer:
 		read only file:		keywords_custom
 		depends on:
 			package:			magic-blends.mse-include
-			version:			2026-08-28
+			version:			2026-12-27
 		depends on:
 			package:			magic-modules.mse-include
 			version:			2026-08-28
