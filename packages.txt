@@ -5538,6 +5538,35 @@ installer:
 			package:		magic-mainframe-extras.mse-include
 			version:		2007-09-23
 installer:
+	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-star-trek-lcars.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-showcase-star-trek-lcars.mse-style
+		version:			2026-11-21
+		installer group:	magic/M15 Frames/Booster Fun/LCARS
+		position hint:		013500
+		short name:			LCARS
+		full name:			Star Trek Showcase
+		icon url:			https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-star-trek-lcars.mse-style.icon.png
+		depends on:
+			package:		magic-mana-star-trek-lcars.mse-symbol-font
+			version:		2026-11-21
+		depends on:
+			package:		magic.mse-game
+			version:		2026-09-06
+		depends on:
+			package:		magic-mana-large.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-mana-small.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-modules.mse-include
+			version:		2026-08-28
+		depends on:
+			package:		magic-mainframe-extras.mse-include
+			version:		2007-09-23
+installer:
 	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-showcase-strixhaven-jp.mse-style.mse-installer
 	downloadable:		true
 	package:
@@ -5597,7 +5626,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-m15-showcase-tarkir-draconic-adventure.mse-style
-		version:			2026-09-06
+		version:			2026-11-06
 		installer group:	magic/M15 Frames/Booster Fun/Draconic Adventure
 		position hint:		012800
 		short name:			Draconic Adventure
@@ -5623,7 +5652,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic-m15-showcase-tarkir-draconic.mse-style
-		version:			2026-09-06
+		version:			2026-11-06
 		installer group:	magic/M15 Frames/Booster Fun/Draconic
 		position hint:		012801
 		short name:			Draconic
@@ -6041,6 +6070,35 @@ installer:
 		depends on:
 			package:			magic-mainframe-extras.mse-include
 			version:			2018-01-01
+installer:
+	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-star-trek-lcars-full-art-lands.mse-style.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-m15-star-trek-lcars-full-art-lands.mse-style
+		version:			2026-11-21
+		installer group:	magic/M15 Frames/Basic Land/LCARS Lands
+		position hint:		020600
+		short name:			LCARS Lands
+		full name:			Star Trek Full Art
+		icon url:			https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-star-trek-lcars-full-art-lands.mse-style.icon.png
+		depends on:
+			package:		magic-mana-star-trek-lcars.mse-symbol-font
+			version:		2026-11-21
+		depends on:
+			package:		magic.mse-game
+			version:		2026-09-06
+		depends on:
+			package:		magic-mana-large.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-mana-small.mse-symbol-font
+			version:		2007-09-23
+		depends on:
+			package:		magic-modules.mse-include
+			version:		2026-08-28
+		depends on:
+			package:		magic-mainframe-extras.mse-include
+			version:		2007-09-23
 installer:
 	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-m15-tapped-FULLART.mse-style.mse-installer
 	downloadable:		true
@@ -7494,6 +7552,19 @@ installer:
 		depends on:
 			package: magic-modules.mse-include
 			version: 2024-10-01
+installer:
+	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-mana-star-trek-lcars.mse-symbol-font.mse-installer
+	downloadable:		true
+	package:
+		name:				magic-mana-star-trek-lcars.mse-symbol-font
+		version:			2026-11-21
+		installer group:	magic/Mana Symbols/Star Trek LCARS Showcase
+		position hint:		850205
+		short name:			Star Trek LCARS Showcase
+		icon url:			https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-mana-star-trek-lcars.mse-symbol-font.icon.png
+		depends on:
+			package:		magic-modules.mse-include
+			version:		2026-08-28
 installer:
 	url:				https://github.com/MagicSetEditorPacks/Installer-Pack/raw/refs/heads/main/magic-mana-thunder-junction-breaking-news.mse-symbol-font.mse-installer
 	downloadable:		true
@@ -11094,7 +11165,7 @@ installer:
 	downloadable:		true
 	package:
 		name:				magic.mse-game
-		version:			2026-11-09
+		version:			2026-11-22
 		installer group:	magic/Game Files
 		position hint:		00
 		short name:			Magic
